@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherpa-ONNX Android Project Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: #0f172a; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; }
+        .gradient-text { background: linear-gradient(135deg, #60a5fa, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="p-8">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-12">
+            <h1 class="text-4xl font-bold gradient-text mb-2">Android TTS & Voice Cloning</h1>
+            <p class="text-slate-400">Sherpa-ONNX + Kotlin + Jetpack Compose</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+                <h3 class="text-lg font-semibold mb-4 flex items-center">
+                    <span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+                    Kotlin Engine
+                </h3>
+                <p class="text-sm text-slate-400 mb-4">Core implementation using Sherpa-ONNX for offline synthesis.</p>
+                <code class="text-xs text-blue-300">com.sherpa.tts.TTSManager</code>
+            </div>
+            <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+                <h3 class="text-lg font-semibold mb-4 flex items-center">
+                    <span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>
+                    Audio Stack
+                </h3>
+                <p class="text-sm text-slate-400 mb-4">Low-latency AudioTrack driver for PCM_FLOAT streaming.</p>
+                <code class="text-xs text-purple-300">com.sherpa.tts.VoiceSynthesizer</code>
+            </div>
+        </div>
+
+        <section class="bg-blue-600/10 border border-blue-500/20 p-8 rounded-3xl">
+            <h2 class="text-2xl font-bold mb-4">Initialised Successfully</h2>
+            <p class="text-slate-300 mb-6">
+                The project has been fully converted to Kotlin for Android. You can now browse the <code>/app</code> directory to see the native source code.
+            </p>
+            <div class="flex gap-4">
+                <div class="bg-slate-900 px-4 py-2 rounded-lg border border-slate-700 text-sm font-mono">
+                    Build: gradlew assembleDebug
+                </div>
+            </div>
+        </section>
+
+        <footer class="mt-20 text-center text-slate-500 text-sm border-t border-slate-800 pt-8">
+            <p>Designed for High-Performance On-Device ML</p>
+        </footer>
+    </div>
+</body>
+</html>

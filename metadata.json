@@ -1,0 +1,7 @@
+{
+  "name": "SherpaOnnxTTSVoiceCloning",
+  "description": "Native Android app featuring on-device TTS with zero-shot voice cloning using Sherpa-ONNX and Kotlin/Compose.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

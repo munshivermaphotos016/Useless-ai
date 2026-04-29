@@ -1,0 +1,10 @@
+{
+  "name": "sherpa-onnx-tts-android",
+  "version": "1.0.0",
+  "description": "Native Android On-Device TTS with Zero-Shot Voice Cloning",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000",
+    "build": "./gradlew assembleDebug",
+    "test": "./gradlew test"
+  }
+}
